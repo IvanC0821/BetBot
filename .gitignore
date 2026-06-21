@@ -1,0 +1,30 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+build/
+dist/
+data/*.db
+data/*.db-journal
+data/odds/
+data/research/
+data/results/
+.pytest_cache/
+.coverage
+htmlcov/
+.DS_Store
+.idea/
+.vscode/
+*.log
+# Working artifacts kept out of git — canonical copies live in data/edgefinder.db
+# + the Obsidian vault (07 Reflections, Daily Reports). Added 2026-06-07.
+data/runs/
+data/logs/
+# /betreflect lessons + daily reports — canonical copies live in the vault
+data/lessons/
+data/reports/
+data/validation-report-*.json
+# Stray root db (the real db is data/edgefinder.db, ignored above)
+/edgefinder.db
